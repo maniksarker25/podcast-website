@@ -28,6 +28,7 @@ const columns = [
       { label: "Support center", href: "/support" },
       { label: "FAQ", href: "/support#faq" },
       { label: "Contact us", href: "/support#contact" },
+      { label: "Delete account", href: "/delete-account" },
     ],
   },
 ];

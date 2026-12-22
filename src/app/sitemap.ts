@@ -8,6 +8,7 @@ const routes = [
   { path: "/support", priority: 0.6 },
   { path: "/terms", priority: 0.3 },
   { path: "/privacy", priority: 0.3 },
+  { path: "/delete-account", priority: 0.2 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

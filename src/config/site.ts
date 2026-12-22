@@ -8,6 +8,7 @@ export const siteConfig = {
   name: "Preach Radio",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://preachradio.com",
   tagline: "Listen. Watch. Go live.",
+  apiUrl: process.env.NEXT_PUBLIC_API_URL ?? "https://api.preachradio.com",
   description:
     "Preach Radio brings radio stations, podcasts, video and live broadcasts together in one app — for listeners, creators and stations.",
   contact: {
